@@ -1,8 +1,14 @@
 Advice for creating a new corpus
 ================================
 
-Annotation
-----------
+Preparation
+-----------
+
+- When developing new guidelines or training new annotators, start by working through simple sentences to establish some basic practices.
+  * It may help to start with English or another relevant language that already has guidelines/data.
+
+Annotating a corpus
+-------------------
 
 - Take care to get sentence segmentation and tokenization right early on. It is painful to adjust these subsequent to SNACS annotation. Keep track of the raw and tokenized version of each sentence.
   * The [utoken tool](https://github.com/uhermjakob/utoken/) may be useful.
